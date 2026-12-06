@@ -160,9 +160,33 @@ These scenarios were theoretical exercises. No actual attack was confirmed durin
 
 ## Evidence and Screenshots
 
-Sanitized screenshots will be added to document the practical analysis.
+The following screenshots document the practical network traffic analysis performed during this laboratory.
 
-Raw packet captures and sensitive network identifiers will not be publicly shared.
+### 1. TCP Anomaly Analysis
+
+![TCP Anomalies](evidence/06-tcp-anomalies.png)
+
+### 2. Protocol Hierarchy
+
+![Protocol Hierarchy](evidence/07-protocol-hierarchy.png)
+
+### 3. Network Endpoints
+
+![Network Endpoints](evidence/08-endpoints.png)
+
+### 4. TCP Conversations
+
+![TCP Conversations](evidence/09-tcp-conversations.png)
+
+### 5. TCP FIN Analysis
+
+![TCP FIN](evidence/11-tcp-fin.png)
+
+### 6. TCP Connection Termination
+
+![TCP Termination](evidence/12-tcp-termination.png)
+
+All published screenshots have been sanitized to protect sensitive network information. Raw packet captures are not publicly shared.
 
 ## Skills Developed
 
@@ -192,7 +216,7 @@ The project demonstrates the importance of evidence-based analysis and distingui
 - [x] TCP anomaly analysis
 - [x] Network statistics analysis
 - [x] SOC theoretical assessment
-- [ ] Evidence and screenshot documentation
+- [x] Evidence and screenshot documentation
 
 ## Author
 
